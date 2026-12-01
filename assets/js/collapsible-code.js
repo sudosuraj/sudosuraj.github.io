@@ -37,22 +37,11 @@
       return;
     }
 
-    const label = !language || ['console', 'plaintext', 'text'].includes(language)
-      ? 'TERMINAL'
-      : language.toUpperCase();
     const terminal = document.createElement('div');
     terminal.className = 'terminal-window';
 
-    const titlebar = document.createElement('div');
-    titlebar.className = 'terminal-titlebar';
-
-    const title = document.createElement('span');
-    title.className = 'terminal-title';
-    title.textContent = label;
-    titlebar.appendChild(title);
-
     block.parentNode.insertBefore(terminal, block);
-    terminal.append(titlebar, block);
+    terminal.appendChild(block);
     block.classList.add('terminal-body');
 
     if (pre.scrollHeight <= collapsedHeight) {
