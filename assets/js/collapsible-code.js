@@ -51,12 +51,6 @@
     title.textContent = label;
     titlebar.appendChild(title);
 
-    const controls = document.createElement('span');
-    controls.className = 'terminal-window-controls';
-    controls.setAttribute('aria-hidden', 'true');
-    controls.innerHTML = '<span class="terminal-window-control terminal-window-control--minimize"></span><span class="terminal-window-control terminal-window-control--maximize"></span><span class="terminal-window-control terminal-window-control--close"></span>';
-    titlebar.appendChild(controls);
-
     block.parentNode.insertBefore(terminal, block);
     terminal.append(titlebar, block);
     block.classList.add('terminal-body');
@@ -71,14 +65,10 @@
     toggle.className = 'terminal-expand';
     toggle.type = 'button';
     toggle.setAttribute('aria-label', 'Expand full output');
-    toggle.setAttribute('aria-expanded', 'false');
     toggle.title = 'Expand full output';
     toggle.addEventListener('click', () => {
-      const expanded = terminal.classList.toggle('is-expanded');
-      terminal.classList.toggle('is-collapsed', !expanded);
-      toggle.setAttribute('aria-expanded', String(expanded));
-      toggle.setAttribute('aria-label', expanded ? 'Collapse output' : 'Expand full output');
-      toggle.title = expanded ? 'Collapse output' : 'Expand full output';
+      terminal.classList.remove('is-collapsed');
+      toggle.remove();
     });
     terminal.appendChild(toggle);
   });
