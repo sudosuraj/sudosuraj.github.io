@@ -127,7 +127,7 @@
 }
 
 .terminal-window .lineno {
-  color: #b6aab3;
+  display: none !important;
 }
 
 .terminal-window.is-collapsed > .terminal-body {

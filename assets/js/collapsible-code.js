@@ -18,7 +18,7 @@
   const terminalOutputPattern =
     /(?:^|\n)\s*(?:# Nmap\b|Starting Nmap\b|Nmap scan report\b|PORT\s+STATE\s+SERVICE\b|ftp>\s|220 \(vsFTPd|230 Login successful\.|Connected to \S+|(?:file|zip2john|nmap|ftp|cat)\s+\S+)/m;
 
-  document.querySelectorAll('.highlighter-rouge pre').forEach((pre) => {
+  document.querySelectorAll('.highlighter-rouge pre.highlight').forEach((pre) => {
     const block = pre.closest('.highlighter-rouge');
 
     if (!block || block.closest('details') || block.closest('.terminal-window')) {
