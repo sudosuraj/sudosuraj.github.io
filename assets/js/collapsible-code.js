@@ -56,8 +56,12 @@
     toggle.setAttribute('aria-label', 'Expand full output');
     toggle.title = 'Expand full output';
     toggle.addEventListener('click', () => {
-      terminal.classList.remove('is-output-collapsed');
-      toggle.remove();
+      const expanded = terminal.classList.toggle('is-output-expanded');
+      terminal.classList.toggle('is-output-collapsed', !expanded);
+
+      const label = expanded ? 'Show less output' : 'Expand full output';
+      toggle.setAttribute('aria-label', label);
+      toggle.title = label;
     });
     terminal.appendChild(toggle);
   });
