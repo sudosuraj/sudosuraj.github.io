@@ -1,5 +1,5 @@
 (() => {
-  const collapsedHeight = 360;
+  const collapsedHeight = 600;
   const terminalLanguages = new Set([
     'bash',
     'batch',
@@ -48,7 +48,7 @@
       return;
     }
 
-    terminal.classList.add('is-collapsed');
+    terminal.classList.add('is-output-collapsed');
 
     const toggle = document.createElement('button');
     toggle.className = 'terminal-expand';
@@ -56,7 +56,7 @@
     toggle.setAttribute('aria-label', 'Expand full output');
     toggle.title = 'Expand full output';
     toggle.addEventListener('click', () => {
-      terminal.classList.remove('is-collapsed');
+      terminal.classList.remove('is-output-collapsed');
       toggle.remove();
     });
     terminal.appendChild(toggle);

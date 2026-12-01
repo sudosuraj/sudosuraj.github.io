@@ -117,8 +117,12 @@
   color: #8ae234 !important;
 }
 
-.terminal-window.is-collapsed > .terminal-body {
-  max-height: 360px;
+.terminal-window.is-output-collapsed {
+  max-height: none !important;
+}
+
+.terminal-window.is-output-collapsed > .terminal-body {
+  max-height: 600px;
   overflow: hidden;
   -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 58px), transparent 100%);
   mask-image: linear-gradient(to bottom, #000 0, #000 calc(100% - 58px), transparent 100%);
