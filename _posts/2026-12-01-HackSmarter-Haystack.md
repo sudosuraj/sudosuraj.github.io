@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  Challenge Lab: Haystack (Medium) - Haystack
+title: "Challenge Lab: Haystack (Medium) - Haystack"
 author:  Suraj Sharma (sudosuraj)
 date:  2026-12-01
 categories:  [writeups]
