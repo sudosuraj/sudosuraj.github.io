@@ -20,7 +20,7 @@
 }
 
 .terminal-window .code-header {
-  display: none;
+  display: none !important;
 }
 
 .terminal-window .rouge-table {
