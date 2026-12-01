@@ -25,6 +25,7 @@
 
 .terminal-window .rouge-table {
   width: 100%;
+  table-layout: fixed;
   margin: 0;
   border: 0;
 }
@@ -39,7 +40,9 @@
 }
 
 .terminal-window .rouge-code {
+  min-width: 0;
   width: 100%;
+  overflow: hidden;
 }
 
 .terminal-window .highlight {
@@ -60,6 +63,8 @@
 .terminal-window .rouge-code pre {
   box-sizing: border-box;
   width: 100%;
+  max-width: 100%;
+  overflow: auto !important;
 }
 
 .terminal-window pre,
