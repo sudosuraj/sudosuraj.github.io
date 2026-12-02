@@ -283,7 +283,7 @@ by Ben "epi" Risher 🤓                 ver: 2.13.1
 200      GET      141l      473w     4740c http://10.0.31.196/roundcube/bin/deluser.sh
 ```
 
-![alt text](image-17.png)
+![Feroxbuster discovers the Roundcube installation](/assets/img/posts/haystack/image-17.png)
 
 I tested the discovered password against the web login and it worked.
 
@@ -292,15 +292,15 @@ Username: justin
 Password: ArepasConQueso2026!
 ```
 
-![alt text](image-13.png)
+![Roundcube login page](/assets/img/posts/haystack/image-13.png)
 
-![alt text](image-14.png)
+![Authenticated Roundcube session](/assets/img/posts/haystack/image-14.png)
 
 On the about modal, it revealed the roundcube version, which was affected by CVE-2025-49113:
 
-![alt text](image-15.png)
+![Roundcube version information](/assets/img/posts/haystack/image-15.png)
 
-![alt text](image-16.png)
+![Roundcube exploit output](/assets/img/posts/haystack/image-16.png)
 
 Clone the repo and run the exploit:
 
