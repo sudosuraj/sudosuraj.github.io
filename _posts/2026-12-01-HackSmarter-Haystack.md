@@ -260,7 +260,7 @@ This completed the privilege escalation from Gilbert to root.
 
 The compromise followed a connected chain of exposed assets, credential reuse, and overly permissive privilege controls:
 
-![alt text](20261202_e33dd9.svg)
+![Haystack attack chain](/assets/img/posts/haystack/attack-chain.svg)
 
 # Lessons Learned
 
