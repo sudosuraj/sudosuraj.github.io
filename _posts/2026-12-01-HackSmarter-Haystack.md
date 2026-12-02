@@ -1,10 +1,10 @@
 ---
 layout: post
 title: "HackSmarter: Haystack (Medium) - Walkthrough"
-author: Suraj Sharma (sudosuraj)
+author: "Suraj Sharma"
 date: 2026-12-01
-categories: [writeups]
-tags: [Linux, HackSmarter, OSCP+, Privilege Escalation]
+categories: [walkthrough]
+tags: [Linux, HackSmarter, OSCP+, CVE-2025-49113, Privilege Escalation]
 image:
   path: /assets/img/headers/hacksmarter-haystack.png
   alt: HackSmarter Haystack
@@ -298,6 +298,8 @@ Password: ArepasConQueso2026!
 ![Authenticated Roundcube session](/assets/img/posts/haystack/image-14.png)
 
 On the about modal, it revealed the roundcube version, which was affected by CVE-2025-49113:
+
+CVE-2025-49113 is a critical post-authentication remote code execution (RCE) vulnerability in Roundcube Webmail caused by PHP object deserialization
 
 ![Roundcube version information](/assets/img/posts/haystack/image-15.png)
 
