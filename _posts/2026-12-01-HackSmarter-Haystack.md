@@ -9,7 +9,7 @@ image:
   path: /assets/img/headers/hacksmarter-haystack.png
   alt: HackSmarter Haystack
 ---
-`
+
 # About
 
 Haystack is a Linux challenge lab from HackSmarter and is part of their OSCP-like collection. The machine is designed to test common OSCP skills, including network enumeration, credential discovery, source-code review, lateral movement, and privilege escalation.
